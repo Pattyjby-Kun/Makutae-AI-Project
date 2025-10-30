@@ -29,3 +29,7 @@ Thumbs.db
 *.bin
 *.h5
 *.ckpt
+
+*.cert
+*.key
+*.pem
