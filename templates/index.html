@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>มัคคุเทศ AI - กล้องอัจฉริยะ</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <h1>📸 มัคคุเทศ AI (AI Tour Guide)</h1>
+  
+  <div class="camera-container">
+    <video id="camera" autoplay playsinline></video>
+    <canvas id="snapshot" style="display:none;"></canvas>
+  </div>
+
+  <button id="captureBtn">📸 ถ่ายภาพ</button>
+
+  <div id="result"></div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
